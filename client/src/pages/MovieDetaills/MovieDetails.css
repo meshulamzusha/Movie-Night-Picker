@@ -1,0 +1,11 @@
+.details-container {
+    display: grid;
+    grid-template-columns: repeat(3 1fr);
+    grid-column: repeat(6 1fr);
+}
+
+.details-container img {
+    width: 300px;
+    grid-column: 1/2;
+    grid-row: 1/6;
+}

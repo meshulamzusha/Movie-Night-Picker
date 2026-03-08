@@ -1,0 +1,17 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  border: solid black;
+  border-radius: 10px;
+}
+
+.movie-details {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px;
+}
+
+.select-seats-btn {
+    background: #ffd773;
+    margin: 20px;
+}
